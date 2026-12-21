@@ -30,3 +30,12 @@ h1,h2,h3{font-family:var(--display);line-height:1.12}h1{font-size:clamp(42px,5.4
 /* Founder portrait framing: keep the full head visible inside the circular frame. */
 .logo-frame { overflow: hidden; }
 .logo-frame img { object-fit: cover; object-position: center 7%; }
+
+/* Founder profile */
+.founder-card{display:flex;align-items:flex-start;gap:18px;margin-top:30px;padding:20px;background:linear-gradient(135deg,rgba(17,48,91,.82),rgba(7,21,47,.9));border:1px solid rgba(32,213,255,.24);border-radius:8px}
+.founder-card>img{width:104px;height:104px;flex:0 0 104px;object-fit:cover;object-position:center 7%;border-radius:50%;border:2px solid rgba(32,213,255,.7);box-shadow:0 0 22px rgba(0,149,255,.2)}
+.founder-label{font-size:9px;font-weight:700;letter-spacing:2px;color:var(--cyan)}
+.founder-details h3{font-size:21px;margin:5px 0 2px;color:var(--white)}
+.founder-role{font-size:12px!important;font-weight:700;color:var(--silver)!important;margin:0 0 9px!important}
+.founder-message{font-size:12px;color:#aebed4;line-height:1.7}
+@media(max-width:650px){.founder-card{gap:13px;padding:16px}.founder-card>img{width:82px;height:82px;flex-basis:82px}.founder-details h3{font-size:18px}}
